@@ -671,7 +671,7 @@ export default class Column extends CoreFeature{
 	
 	setWidthActual(width){
 		if(isNaN(width)){
-			width = Math.floor((this.table.element.clientWidth/100) * parseInt(width));
+			width = Math.floor((this.table.element.clientWidth/100) * Number.parseInt(width));
 		}
 		
 		width = Math.max(this.minWidth, width);
