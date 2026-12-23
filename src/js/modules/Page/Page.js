@@ -810,7 +810,7 @@ export default class Page extends Module{
 		}
 		
 		if(data.data){
-			this.max = parseInt(data.last_page) || 1;
+			this.max = Number.parseInt(data.last_page) || 1;
 
 			this.remoteRowCountEstimate = typeof data.last_row !== "undefined" ? data.last_row : (data.last_page * this.size - (this.page == data.last_page ? (this.size - data.data.length) : 0));
 			
