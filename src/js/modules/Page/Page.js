@@ -556,7 +556,7 @@ export default class Page extends Module{
 	
 	setPageSize(size){
 		if(size !== true){
-			size = parseInt(size);
+			size = Number.parseInt(size);
 		}
 
 		if(size > 0){
