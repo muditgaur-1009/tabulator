@@ -119,7 +119,7 @@ export default {
 		// number comparisons - use existing filters
 		if (search.indexOf("<=") === 0)
 			return this["<="](
-				parseFloat(search.substring(2)),
+				Number.parseFloat(search.substring(2)),
 				rowVal,
 				rowData,
 				filterParams
