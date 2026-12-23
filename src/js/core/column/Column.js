@@ -209,14 +209,14 @@ export default class Column extends CoreFeature{
 		}
 		
 		//set min width if present
-		this.setMinWidth(parseInt(def.minWidth));
+		this.setMinWidth(Number.parseInt(def.minWidth));
 		
 		if (def.maxInitialWidth) {
-			this.maxInitialWidth = parseInt(def.maxInitialWidth);
+			this.maxInitialWidth = Number.parseInt(def.maxInitialWidth);
 		}
 		
 		if(def.maxWidth){
-			this.setMaxWidth(parseInt(def.maxWidth));
+			this.setMaxWidth(Number.parseInt(def.maxWidth));
 		}
 		
 		this.reinitializeWidth();
