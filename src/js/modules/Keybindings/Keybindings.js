@@ -116,7 +116,7 @@ export default class Keybindings extends Module{
 					break;
 
 				default:
-					symbol = isNaN(symbol) ? symbol.toUpperCase().charCodeAt(0) : parseInt(symbol);
+					symbol = isNaN(symbol) ? symbol.toUpperCase().charCodeAt(0) : Number.parseInt(symbol);
 					binding.keys.push(symbol);
 
 					if(!this.watchKeys[symbol]){
