@@ -739,7 +739,7 @@ export default class Page extends Module{
 				end = data.length;
 			}else{
 				start = this.size * (this.page - 1);
-				end = start + parseInt(this.size);
+				end = start + Number.parseInt(this.size);
 			}
 			
 			this._setPageButtons();
