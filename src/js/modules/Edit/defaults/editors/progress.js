@@ -54,8 +54,8 @@ export default function(cell, onRendered, success, cancel, editorParams){
 	element.style.padding = "4px 4px";
 
 	//make sure value is in range
-	value = Math.min(parseFloat(value), max);
-	value = Math.max(parseFloat(value), min);
+	value = Math.min(Number.parseFloat(value), max);
+	value = Math.max(Number.parseFloat(value), min);
 
 	//workout percentage
 	value = Math.round((value - min) / percent);
