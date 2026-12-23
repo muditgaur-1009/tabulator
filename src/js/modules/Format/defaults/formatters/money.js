@@ -1,5 +1,5 @@
 export default function(cell, formatterParams, onRendered){
-	var floatVal = parseFloat(cell.getValue()),
+	var floatVal = Number.parseFloat(cell.getValue()),
 	sign = "",
 	number, integer, decimal, rgx, value;
 
