@@ -25,7 +25,7 @@ export default function (cell, formatterParams, onRendered) {
 			if(humanize){
 				return newDatetime.diff(date, unit).toHuman()  + (suffix ? " " + suffix : "");
 			}else{
-				return parseInt(newDatetime.diff(date, unit)[unit]) + (suffix ? " " + suffix : "");
+				return Number.parseInt(newDatetime.diff(date, unit)[unit]) + (suffix ? " " + suffix : "");
 			}
 		} else {
 
