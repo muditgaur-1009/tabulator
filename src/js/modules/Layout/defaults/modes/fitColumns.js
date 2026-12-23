@@ -104,7 +104,7 @@ export default function(columns, forced){
 		if(column.visible){
 
 			width = column.definition.width;
-			minWidth =  parseInt(column.minWidth);
+			minWidth =  Number.parseInt(column.minWidth);
 
 			if(width){
 
