@@ -264,8 +264,8 @@ export default class DataTree extends Module{
 			}else{
 				let computed = window.getComputedStyle(el);
 				let basePadding = this.table.rtl 
-					? parseInt(computed.paddingRight) || 0
-					: parseInt(computed.paddingLeft) || 0;
+					? Number.parseInt(computed.paddingRight) || 0
+					: Number.parseInt(computed.paddingLeft) || 0;
 
 				let paddingValue = basePadding + (config.index * this.indent) + "px";
 
