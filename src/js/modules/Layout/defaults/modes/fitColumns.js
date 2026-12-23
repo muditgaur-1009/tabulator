@@ -16,9 +16,9 @@ export default function(columns, forced){
 
 		if(typeof(width) == "string"){
 			if(width.indexOf("%") > -1){
-				colWidth = (totalWidth / 100) * parseInt(width);
+				colWidth = (totalWidth / 100) * Number.parseInt(width);
 			}else{
-				colWidth = parseInt(width);
+				colWidth = Number.parseInt(width);
 			}
 		}else{
 			colWidth = width;
