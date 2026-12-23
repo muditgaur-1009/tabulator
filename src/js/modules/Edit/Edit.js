@@ -623,13 +623,13 @@ export default class Edit extends Module{
 			cellEl = cell.getElement();
 			
 			if(this.table.modExists("frozenColumns")){
-				leftEdge += parseInt(this.table.modules.frozenColumns.leftMargin || 0);
-				rightEdge -= parseInt(this.table.modules.frozenColumns.rightMargin || 0);
+				leftEdge += Number.parseInt(this.table.modules.frozenColumns.leftMargin || 0);
+				rightEdge -= Number.parseInt(this.table.modules.frozenColumns.rightMargin || 0);
 			}
 			
 			if(this.table.options.renderHorizontal === "virtual"){
-				leftEdge -= parseInt(this.table.columnManager.renderer.vDomPadLeft);
-				rightEdge -= parseInt(this.table.columnManager.renderer.vDomPadLeft);
+				leftEdge -= Number.parseInt(this.table.columnManager.renderer.vDomPadLeft);
+				rightEdge -= Number.parseInt(this.table.columnManager.renderer.vDomPadLeft);
 			}
 			
 			if(cellEl.offsetLeft < leftEdge){
