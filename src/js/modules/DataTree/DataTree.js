@@ -251,8 +251,8 @@ export default class DataTree extends Module{
 
 				let computed = window.getComputedStyle(config.branchEl);
 				let baseMargin = this.table.rtl 
-					? parseInt(computed.marginRight) || 0
-					: parseInt(computed.marginLeft) || 0;
+					? Number.parseInt(computed.marginRight) || 0
+					: Number.parseInt(computed.marginLeft) || 0;
 
 				let indentValue = baseMargin + (config.index * this.indent) + "px";
 
