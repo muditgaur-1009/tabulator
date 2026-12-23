@@ -9,8 +9,8 @@ export default function(cell, formatterParams = {}, onRendered){ //progress bar
 	percent, percentValue, color, legend, legendColor;
 
 	//make sure value is in range
-	percentValue = parseFloat(value) <= max ? parseFloat(value) : max;
-	percentValue = parseFloat(percentValue) >= min ? parseFloat(percentValue) : min;
+	percentValue = Number.parseFloat(value) <= max ? Number.parseFloat(value) : max;
+	percentValue = Number.parseFloat(percentValue) >= min ? Number.parseFloat(percentValue) : min;
 
 	//workout percentage
 	percent = (max - min) / 100;
