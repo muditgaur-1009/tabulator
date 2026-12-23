@@ -61,7 +61,7 @@ export default {
 		if(value === "" || value === null || typeof value === "undefined"){
 			return true;
 		}
-		return parseFloat(value) >= parameters;
+		return Number.parseFloat(value) >= parameters;
 	},
 
 	//starts with  value
