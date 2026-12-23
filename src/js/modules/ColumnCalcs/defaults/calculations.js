@@ -13,7 +13,7 @@ export default {
 			output = precision !== false ? output.toFixed(precision) : output;
 		}
 
-		return parseFloat(output).toString();
+		return Number.parseFloat(output).toString();
 	},
 	"max":function(values, data, calcParams){
 		var output = null,
