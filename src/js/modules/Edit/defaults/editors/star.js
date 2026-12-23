@@ -104,7 +104,7 @@ export default function(cell, onRendered, success, cancel, editorParams){
 	}
 
 	//ensure value does not exceed number of stars
-	value = Math.min(parseInt(value), maxStars);
+	value = Math.min(Number.parseInt(value), maxStars);
 
 	// set initial styling of stars
 	starChange(value);
