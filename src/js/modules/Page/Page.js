@@ -526,7 +526,7 @@ export default class Page extends Module{
 				return this.setPage(this.max);
 		}
 		
-		page = parseInt(page);
+		page = Number.parseInt(page);
 		
 		if((page > 0 && page <= this.max) || this.mode !== "local"){
 			this.page = page;
