@@ -500,7 +500,7 @@ export default class Page extends Module{
 	//set the maximum page
 	setMaxPage(max){
 		
-		max = parseInt(max);
+		max = Number.parseInt(max);
 		
 		this.max = max || 1;
 		
