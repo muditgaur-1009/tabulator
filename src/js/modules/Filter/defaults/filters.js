@@ -140,7 +140,7 @@ export default {
 			);
 		if (search.indexOf(">") === 0)
 			return this[">"](
-				parseFloat(search.substring(1)),
+				Number.parseFloat(search.substring(1)),
 				rowVal,
 				rowData,
 				filterParams
